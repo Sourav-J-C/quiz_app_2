@@ -1,0 +1,1 @@
+keytool -genkey -v -keystore "C:\Users\Hp\OneDrive\Documents\flutter24\project flutter\quiz app2\quiz_app_2\android\key\upload-keystore.jks" -storetype JKS -keyalg RSA -keysize 2048 -validity 10000 -alias upload
